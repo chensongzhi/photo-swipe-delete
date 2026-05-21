@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-debug-30:\\layout_activity_image_viewer.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-main-32:\\layout\\activity_image_viewer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-debug-30:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-main-32:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-debug-30:\\layout_item_media.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-main-32:\\layout\\item_media.xml"
+    },
+    {
+        "merged": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-debug-30:\\layout_item_image_full.xml.flat",
+        "source": "C:\\Users\\Administrator\\.gradle\\daemon\\8.6\\com.photoapp.gallery.app-main-32:\\layout\\item_image_full.xml"
+    },
+    {
+        "merged": "com.photoapp.gallery.app-debug-30:/layout_item_image_full.xml.flat",
+        "source": "com.photoapp.gallery.app-main-32:/layout/item_image_full.xml"
+    }
+]

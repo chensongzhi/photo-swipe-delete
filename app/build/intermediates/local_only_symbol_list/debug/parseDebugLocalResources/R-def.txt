@@ -1,0 +1,28 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color delete_overlay_color
+color error_color
+color placeholder_color
+color white
+id deleteHintText
+id deleteOverlay
+id emptyText
+id fabUndo
+id gestureOverlay
+id imageView
+id imageViewFull
+id nameText
+id progressBar
+id recyclerView
+id textFileName
+id toolbar
+id videoIcon
+id viewPager
+layout activity_image_viewer
+layout activity_main
+layout item_image_full
+layout item_media
+string app_name
+style Theme.PhotoApp
+style Theme.PhotoApp.FullScreen
